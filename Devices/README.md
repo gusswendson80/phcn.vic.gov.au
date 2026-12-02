@@ -17,7 +17,6 @@
 - [envoy more details look at the tga date.pdf](./envoy%20more%20details%20look%20at%20the%20tga%20date.pdf)
 - [esteeem1.jpg](./esteeem1.jpg)
 - [esteem implant.png](./esteem%20implant.png)
-- [investigate tiny iot 4t lte-m devices that could... (2).pdf](./investigate%20tiny%20iot%204t%20lte-m%20devices%20that%20could...%20(2).pdf)
 - [investigate tiny iot 4t lte-m devices that could....pdf](./investigate%20tiny%20iot%204t%20lte-m%20devices%20that%20could....pdf)
 - [iot.pdf](./iot.pdf)
 - [telsta m2m iot.pdf](./telsta%20m2m%20iot.pdf)
