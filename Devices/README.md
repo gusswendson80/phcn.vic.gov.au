@@ -1,8 +1,7 @@
 # Devices Index
 
 - [Abbott DBS Models Research.pdf](./Abbott%20DBS%20Models%20Research.pdf)
-- [Compare implantable medical battery chemistries (... (1).pdf](./Compare%20implantable%20medical%20battery%20chemistries%20(...%20(1).pdf)
-- [Compare implantable medical battery chemistries (....pdf](./Compare%20implantable%20medical%20battery%20chemistries%20(....pdf)
+- [Compare implantable medical battery chemistries.pdf](./Compare%20implantable%20medical%20battery%20chemistries.pdf)
 - [DBS Companies in Macquarie Park.pdf](./DBS%20Companies%20in%20Macquarie%20Park.pdf)
 - [Envoy Medical Devices Overview.pdf](./Envoy%20Medical%20Devices%20Overview.pdf)
 - [Envoy Medical Share Price Decline 1.pdf](./Envoy%20Medical%20Share%20Price%20Decline%201.pdf)
