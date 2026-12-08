@@ -1,6 +1,6 @@
 # what I think was used in this
 
-
+- [4G IoT Modem SIM Slots.pdf](./4G%20IoT%20Modem%20SIM%20Slots.pdf)
 - [Abbott DBS Models Research.pdf](./Abbott%20DBS%20Models%20Research.pdf)
 - [Compare implantable medical battery chemistries.pdf](./Compare%20implantable%20medical%20battery%20chemistries.pdf)
 - [DBS Companies in Macquarie Park.pdf](./DBS%20Companies%20in%20Macquarie%20Park.pdf)
