@@ -1,4 +1,5 @@
-# Devices Index
+# what I think was used in this
+
 
 - [Abbott DBS Models Research.pdf](./Abbott%20DBS%20Models%20Research.pdf)
 - [Compare implantable medical battery chemistries.pdf](./Compare%20implantable%20medical%20battery%20chemistries.pdf)

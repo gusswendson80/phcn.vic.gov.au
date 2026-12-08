@@ -1,6 +1,6 @@
 # Photos Index
 
-Automatically refreshed index of files in this directory.
+These show the DBS, Wires across my brain and black holes where my middle ear is...
 
 ## Images
 
