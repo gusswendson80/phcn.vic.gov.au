@@ -1,4 +1,3 @@
-# Documentation Index
 # Discharge Summaries, Hospital Records, Various Correspondence 
 
 - [AS DC summary 02-09-2026.pdf](./AS%20DC%20summary%2002-09-2026.pdf)
